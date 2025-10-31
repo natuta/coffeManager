@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+.coverage
+htmlcov/
+
+# Entorno virtual
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Streamlit (logs/estado local)
+.streamlit/
+
+# Sistemas
+.DS_Store
+Thumbs.db
